@@ -1,0 +1,14 @@
+{
+  "paid": [
+    {
+      "currency": "EUR",
+      "minor_units": 100
+    }
+  ],
+  "allocated": [
+    {
+      "currency": "EUR",
+      "minor_units": 85
+    }
+  ]
+}

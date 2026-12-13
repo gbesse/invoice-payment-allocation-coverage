@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-payment-allocation-coverage"
+version = "0.1.0a1"
+description = "FR: Rapprocher allocations et versements par devise | EN: Reconcile allocations and remittances by currency | ES: Conciliar asignaciones y remesas por moneda"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+invoice-payment-allocation-coverage = "invoice_payment_allocation_coverage.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["invoice_payment_allocation_coverage*"]
